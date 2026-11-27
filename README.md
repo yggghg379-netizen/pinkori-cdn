@@ -1,1 +1,1 @@
-Сервер хранения и быстрой доставки картинок для приложения Pinkori.
+Image storage and fast delivery server for the Pinkori application.
