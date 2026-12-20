@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/mp3/:file*",
+      "destination": "/api/media?pathname=mp3/:file*"
+    },
+    {
+      "source": "/picturemusic/:file*",
+      "destination": "/api/media?pathname=picturemusic/:file*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Access-Control-Allow-Methods",
+          "value": "GET, POST, HEAD, OPTIONS"
+        },
+        {
+          "key": "Access-Control-Allow-Headers",
+          "value": "Content-Type, Range, If-None-Match"
+        },
+        {
+          "key": "Access-Control-Expose-Headers",
+          "value": "Accept-Ranges, Content-Length, Content-Range, Content-Type, ETag"
+        }
+      ]
+    }
+  ]
+}
